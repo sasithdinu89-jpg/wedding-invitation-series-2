@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 577" width="432" height="577" role="img" aria-label="Couple placeholder">
+  <!-- PLACEHOLDER: replace with a transparent PNG/WebP/SVG of your couple (ratio ~ 3:4) -->
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#EDE4F7"/></linearGradient>
+  </defs>
+  <path d="M36 560 V210 A180 180 0 0 1 396 210 V560 Z" fill="url(#g)" stroke="#C8AE7D" stroke-width="3"/>
+  <path d="M54 548 V212 A162 162 0 0 1 378 212 V548 Z" fill="none" stroke="#C3A9E0" stroke-width="1.5" stroke-dasharray="3 6"/>
+  <!-- bride -->
+  <circle cx="170" cy="230" r="34" fill="#E9D5C3"/>
+  <path d="M136 232 Q138 188 172 190 Q206 190 204 236 Q190 214 170 214 Q150 214 136 232Z" fill="#4A2E63"/>
+  <path d="M140 270 Q170 258 200 270 L236 540 H104 Z" fill="#C3A9E0" stroke="#8E6FB7" stroke-width="2"/>
+  <path d="M120 540 Q170 470 220 540Z" fill="#fff" opacity=".55"/>
+  <!-- groom -->
+  <circle cx="262" cy="218" r="34" fill="#E2C7AE"/>
+  <path d="M229 214 Q232 182 264 183 Q296 184 296 214 Q280 200 262 200 Q244 200 229 214Z" fill="#35264A"/>
+  <path d="M226 262 H298 L312 540 H212 Z" fill="#4A2E63"/>
+  <path d="M262 262 L250 292 L262 330 L274 292 Z" fill="#fff"/>
+  <path d="M262 300 l-6 8 6 14 6 -14z" fill="#8E6FB7"/>
+  <!-- hearts -->
+  <path d="M216 136 c-8 -14 -28 -4 -16 10 l16 16 16 -16 c12 -14 -8 -24 -16 -10z" fill="#8E6FB7" opacity=".85"/>
+  <text x="216" y="580" text-anchor="middle" font-family="Georgia,serif" font-size="0"> </text>
+</svg>

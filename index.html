@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#FBF8FF">
+
+  <!-- ══════════════════════════════════════════════════════════════
+       SHARE PREVIEW (WhatsApp / Facebook / X / iMessage)
+       Crawlers do NOT run JavaScript, so these tags must be edited here.
+       og:url and og:image must be ABSOLUTE URLs of your live site.
+       ══════════════════════════════════════════════════════════════ -->
+  <title>Isabella &amp; Julian — Wedding Invitation</title>
+  <meta name="description" content="You are warmly invited to the wedding of Isabella and Julian.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Isabella &amp; Julian — Wedding Invitation">
+  <meta property="og:description" content="You are warmly invited to the wedding of Isabella and Julian.">
+  <meta property="og:url" content="https://your-domain.example/">
+  <meta property="og:image" content="https://your-domain.example/assets/images/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Isabella and Julian's wedding invitation">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Isabella &amp; Julian — Wedding Invitation">
+  <meta name="twitter:description" content="You are warmly invited to the wedding of Isabella and Julian.">
+  <meta name="twitter:image" content="https://your-domain.example/assets/images/og-image.png">
+
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+
+  <!-- Fonts: display (Cinzel Decorative / Cinzel) · script (Great Vibes) · body (Cormorant Garamond) · Sinhala (Noto Serif Sinhala) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Great+Vibes&family=Noto+Serif+Sinhala:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- All visible text is filled in from the CONFIG block at the top of script.js.
+       Elements carrying data-* attributes are the "slots" it writes into. -->
+
+  <!-- ════════ ambient layers (decorative) ════════ -->
+  <div id="ray-wrap" class="ray-wrap" aria-hidden="true"></div>
+  <canvas id="petal-canvas" aria-hidden="true"></canvas>
+
+  <noscript>
+    <p class="noscript">Please enable JavaScript to view this invitation.</p>
+  </noscript>
+
+  <!-- ════════ 1. WELCOME GATE (cover / splash) ════════ -->
+  <section id="welcome" aria-label="Welcome">
+    <div class="welcome-inner">
+      <div class="medallion">
+        <img class="medallion-ring" src="assets/images/mandala-medallion.svg" alt="" width="400" height="400">
+        <div class="medallion-couple">
+          <img data-couple-img src="assets/images/couple-placeholder.svg" alt="Illustration of the bride and groom" width="432" height="577">
+        </div>
+      </div>
+      <p class="welcome-line si" data-si="welcomeLine"></p>
+      <p class="welcome-small si" data-si="welcomeSmall"></p>
+      <h1 class="couple-script" data-couple></h1>
+      <button id="enter-btn" class="btn-gold" type="button"><span class="si" data-si="enterButton"></span></button>
+    </div>
+  </section>
+
+  <!-- ════════ side nav dots ════════ -->
+  <nav id="nav-dots" aria-label="Section navigation">
+    <a href="#invitation" data-target="invitation" aria-label="Invitation"><span></span></a>
+    <a href="#countdown"  data-target="countdown"  aria-label="Countdown"><span></span></a>
+    <a href="#venue"      data-target="venue"      aria-label="Venue"><span></span></a>
+    <a href="#rsvp"       data-target="rsvp"       aria-label="RSVP"><span></span></a>
+  </nav>
+
+  <main id="main" hidden>
+
+    <!-- ════════ 2. THE INVITATION CARD ════════ -->
+    <section id="invitation" class="section reveal">
+      <!-- slow-scrolling faint ornament behind the card -->
+      <div class="ornament-track" aria-hidden="true">
+        <img src="assets/images/procession-band.svg" alt="">
+        <img src="assets/images/procession-band.svg" alt="">
+      </div>
+
+      <article class="card">
+        <div class="band-strip top" aria-hidden="true">
+          <div class="band-track">
+            <img src="assets/images/procession-band.svg" alt="">
+            <img src="assets/images/procession-band.svg" alt="">
+          </div>
+        </div>
+
+        <!-- Couple image (or optional looping video, see CONFIG.heroVideo) -->
+        <div class="card-banner">
+          <img data-couple-img src="assets/images/couple-placeholder.svg" alt="The bride and groom" width="432" height="577">
+        </div>
+
+        <p class="family" data-bride-parents></p>
+        <p class="joiner" data-together></p>
+        <p class="family" data-groom-parents></p>
+
+        <p class="request" data-request></p>
+        <p class="request tight" data-children></p>
+
+        <h2 class="couple-script big" data-couple></h2>
+
+        <img class="divider" src="assets/images/divider.svg" alt="" aria-hidden="true">
+
+        <div class="date-block">
+          <span class="d-year"  data-year></span>
+          <span class="d-month" data-month></span>
+          <span class="d-day"   data-day></span>
+          <span class="d-dow"   data-dow></span>
+        </div>
+        <p class="time-text" data-time></p>
+        <p class="ceremony-text" data-ceremony></p>
+
+        <img class="divider" src="assets/images/divider.svg" alt="" aria-hidden="true">
+
+        <p class="at-the">at the</p>
+        <p class="venue-name"   data-venue-name></p>
+        <p class="venue-detail" data-venue-detail></p>
+        <p class="venue-detail" data-venue-city></p>
+
+        <p class="rsvp-line">R.S.V.P.</p>
+        <p class="rsvp-by" data-rsvp-by></p>
+        <p class="phones"  data-phones></p>
+        <p class="blessing si" data-si="blessing"></p>
+
+        <div class="band-strip bottom" aria-hidden="true">
+          <div class="band-track">
+            <img src="assets/images/procession-band.svg" alt="">
+            <img src="assets/images/procession-band.svg" alt="">
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ════════ 3. COUNTDOWN ════════ -->
+    <section id="countdown" class="section reveal">
+      <p class="eyebrow">The Big Day</p>
+      <h2 class="display">Counting Down to Forever</h2>
+      <p class="sub" data-long-date></p>
+      <div class="clock" role="timer" aria-live="off">
+        <div class="unit"><span id="cd-days">00</span><em>Days</em></div>
+        <div class="unit"><span id="cd-hours">00</span><em>Hours</em></div>
+        <div class="unit"><span id="cd-mins">00</span><em>Minutes</em></div>
+        <div class="unit"><span id="cd-secs">00</span><em>Seconds</em></div>
+      </div>
+      <p id="cd-done" class="cd-done" hidden>Today is the day 💜</p>
+
+      <!-- Add-to-calendar actions (wired up in script.js) -->
+      <div class="actions">
+        <a class="btn-gold small" data-cal-google target="_blank" rel="noopener">Add to Google Calendar</a>
+        <button class="btn-outline small" type="button" data-cal-ics>Download .ics</button>
+      </div>
+      <img class="divider wide" src="assets/images/divider.svg" alt="" aria-hidden="true">
+    </section>
+
+    <!-- ════════ 4. VENUE ════════ -->
+    <section id="venue" class="section reveal">
+      <p class="eyebrow">Join us at</p>
+      <h2 class="display">The Venue</h2>
+      <p class="venue-name"   data-venue-name></p>
+      <p class="venue-detail" data-venue-detail></p>
+      <p class="venue-detail" data-venue-city></p>
+      <div class="map-frame">
+        <iframe title="Map to the venue" data-map loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+      <a class="btn-gold small" data-map-link target="_blank" rel="noopener">Get Directions</a>
+      <img class="divider wide" src="assets/images/divider.svg" alt="" aria-hidden="true">
+    </section>
+
+    <!-- ════════ 5. RSVP (no backend: opens WhatsApp / email with a pre-filled message) ════════ -->
+    <section id="rsvp" class="section reveal">
+      <p class="eyebrow">Kindly respond</p>
+      <h2 class="display">R.S.V.P.</h2>
+      <p class="sub" data-rsvp-by></p>
+
+      <form id="rsvp-form" class="rsvp-form" novalidate>
+        <!-- honeypot: real guests never see this -->
+        <p class="hidden-field" aria-hidden="true">
+          <label>Leave empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+        </p>
+
+        <label class="fld">
+          <span>Guest name</span>
+          <input type="text" name="name" required autocomplete="name">
+        </label>
+
+        <label class="fld">
+          <span>Phone number</span>
+          <input type="tel" name="phone" autocomplete="tel">
+        </label>
+
+        <fieldset class="fld">
+          <legend>Will you attend?</legend>
+          <label class="radio"><input type="radio" name="attend" value="Yes" checked> Yes, with pleasure</label>
+          <label class="radio"><input type="radio" name="attend" value="No"> Sadly, no</label>
+        </fieldset>
+
+        <label class="fld">
+          <span>Number of guests</span>
+          <input type="number" name="guests" min="1" max="20" value="1">
+        </label>
+
+        <label class="fld">
+          <span>Message</span>
+          <textarea name="message" rows="3" placeholder="Leave your wishes for the couple…"></textarea>
+        </label>
+
+        <button type="submit" class="btn-gold wide-btn" data-rsvp-submit>Send R.S.V.P.</button>
+        <button class="btn-outline wide-btn" type="button" data-rsvp-email hidden>Or send by email</button>
+        <p class="form-status" role="status" aria-live="polite" data-rsvp-status></p>
+      </form>
+    </section>
+
+    <footer class="reveal">
+      <img class="divider" src="assets/images/divider.svg" alt="" aria-hidden="true">
+      <p class="with-love">With Love</p>
+      <p class="footer-couple" data-couple></p>
+      <p class="monogram small" data-monogram></p>
+    </footer>
+  </main>
+
+  <!-- music toggle (revealed after the gate opens, only if CONFIG.musicFile is set) -->
+  <button id="music-btn" class="music-btn" type="button" aria-label="Toggle background music" aria-pressed="false" hidden>
+    <span class="bars"><i></i><i></i><i></i><i></i></span>
+  </button>
+  <audio id="bg-audio" loop preload="none"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
